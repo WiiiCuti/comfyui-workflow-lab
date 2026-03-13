@@ -1,0 +1,12 @@
+cat <<EOF > .gitignore
+models/
+checkpoints/
+vae/
+loras/
+embeddings/
+venv/
+__pycache__/
+*.ckpt
+*.safetensors
+*.pt
+EOF
